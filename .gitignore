@@ -1,0 +1,9 @@
+﻿.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+*_walmart_products.csv
+*_walmart_reviews.csv
+walmart_debug_json/
+.DS_Store
